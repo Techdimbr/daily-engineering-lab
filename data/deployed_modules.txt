@@ -68,3 +68,4 @@ event_driven_cqrs_bus_v67
 binary_search_rotated_v68
 circuit_breaker_v69
 lru_cache_v70
+trie_autocomplete_v71
