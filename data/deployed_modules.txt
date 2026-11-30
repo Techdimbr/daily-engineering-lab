@@ -72,3 +72,4 @@ trie_autocomplete_v71
 trie_autocomplete_v72
 consistent_hashing_v73
 lru_cache_v74
+binary_search_rotated_v75
