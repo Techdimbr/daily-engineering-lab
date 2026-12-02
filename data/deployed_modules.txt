@@ -76,3 +76,4 @@ binary_search_rotated_v75
 circuit_breaker_v76
 consistent_hashing_v77
 rate_limiter_token_bucket_v78
+binary_search_rotated_v79
