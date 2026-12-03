@@ -79,3 +79,4 @@ rate_limiter_token_bucket_v78
 binary_search_rotated_v79
 system_health_monitor_v80
 system_health_monitor_v81
+binary_search_rotated_v82
